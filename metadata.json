@@ -1,0 +1,10 @@
+{
+  "name": "AMP Technologies Store",
+  "description": "A comprehensive e-commerce platform for CCTV, Fire Alarms, Biometrics, and ELV systems including professional installation services.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
